@@ -5,3 +5,5 @@ Welcome to the `tiktok-voice` wiki! Please see the pages on the right for docume
 ## [Status Codes](https://github.com/oscie57/tiktok-voice/wiki/Status-Codes)
 
 ## [Voice Codes](https://github.com/oscie57/tiktok-voice/wiki/Voice-Codes)
+
+## [Obtaining SessionID](https://github.com/oscie57/tiktok-voice/wiki/Obtaining-SessionID)
